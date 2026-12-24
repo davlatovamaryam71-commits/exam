@@ -1,0 +1,161 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: 'Inter', sans-serif;
+background-color: #1B3764;
+color: #FFFFFF;
+}
+.wrap {
+max-width: 1300px;
+margin: 0 auto;
+padding: 0 30px;
+}
+.head {
+padding: 25px 0;
+}
+.row {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.side {
+display: flex;
+align-items: center;
+gap: 35px;
+}
+.logo img {
+height: 36px;
+display: block;
+}
+.icons {
+display: flex;
+gap: 10px;
+}
+.icon {
+width: 45px;
+height: 45px;
+background-color: #FFFFFF;
+color: #1B3764;
+display: flex;
+justify-content: center;
+align-items: center;
+font-weight: 700;
+font-size: 16px;
+}
+.nav {
+display: flex;
+align-items: center;
+gap: 35px;
+}
+.link {
+color: #FFFFFF;
+text-decoration: none;
+font-size: 16px;
+}
+.link.active,
+.link:hover {
+color: #FFCA42;
+}
+.shop {
+font-size: 20px;
+}
+.btn {
+background-color: #FFCA42;
+color: #1B3764;
+font-family: 'Cardo', serif;
+font-weight: 700;
+font-size: 18px;
+padding: 18px 42px;
+text-decoration: none;
+display: inline-block;
+}
+.hero {
+padding: 70px 0 100px;
+}
+.grid {
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 60px;
+}
+.text {
+max-width: 580px;
+}
+.sub {
+font-family: 'Cardo', serif;
+font-style: italic;
+font-size: 22px;
+display: flex;
+align-items: center;
+gap: 14px;
+margin-bottom: 16px;
+}
+.bar {
+width: 35px;
+height: 2px;
+background-color: #FFCA42;
+display: inline-block;
+}
+.big {
+font-family: 'Cardo', serif;
+font-size: 64px;
+font-weight: 700;
+line-height: 1.15;
+margin-bottom: 26px;
+}
+.small {
+color: #B4C7E7;
+font-size: 17px;
+line-height: 1.7;
+margin-bottom: 42px;
+}
+.btns {
+display: flex;
+align-items: center;
+gap: 42px;
+margin-bottom: 52px;
+}
+.read {
+color: #FFFFFF;
+font-family: 'Cardo', serif;
+font-size: 18px;
+text-decoration: none;
+border-bottom: 1px solid #FFFFFF;
+padding-bottom: 4px;
+}
+.cards {
+display: flex;
+gap: 55px;
+}
+.card {
+display: flex;
+align-items: flex-start;
+gap: 13px;
+}
+.dot {
+width: 15px;
+height: 15px;
+background-color: #FFCA42;
+border-radius: 50%;
+margin-top: 6px;
+}
+.top {
+display: block;
+font-family: 'Cardo', serif;
+font-size: 23px;
+font-weight: 700;
+margin-bottom: 5px;
+}
+.bot {
+color: #B4C7E7;
+font-size: 15px;
+}
+.img {
+width: 520px;
+max-width: 100%;
+height: auto;
+display: block;
+}
