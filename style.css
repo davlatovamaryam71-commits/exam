@@ -414,3 +414,69 @@ display: block;
   max-width: 245px;
   margin: 0 auto;
 }
+/* Пятая секция: Get Book Copy Today! */
+.copy {
+  background-color: #1B3764;
+  color: #FFFFFF;
+  padding: 70px 0;
+}
+
+.box5 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+}
+
+.left5 {
+  max-width: 540px;
+}
+
+.h2w {
+  font-family: 'Cardo', serif;
+  font-size: 42px;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 20px;
+}
+
+.line3 {
+  width: 50px;
+  height: 3px;
+  background-color: #FFCA42;
+  display: block;
+  margin-bottom: 26px;
+}
+
+.text5 {
+  font-family: 'Inter', sans-serif;
+  color: #B4C7E7;
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+
+.btn3 {
+  border: 2px solid #FFCA42;
+  background-color: transparent;
+  color: #FFFFFF;
+  font-family: 'Cardo', serif;
+  font-weight: 700;
+  font-size: 18px;
+  padding: 16px 46px;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.2s;
+}
+
+.btn3:hover {
+  background-color: #FFCA42;
+  color: #1B3764;
+}
+
+.pic5 {
+  width: 540px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
