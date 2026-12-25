@@ -263,4 +263,112 @@ display: block;
 
 .btn2:hover {
   background-color: #FFCA42;
+}/* Третья секция: About The Author */
+.about {
+  background-color: #F5F8FC;
+  color: #1B3764;
+  padding: 130px 0;
+}
+
+.box3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 100px;
+}
+
+.photo {
+  position: relative;
+  width: 500px;
+  flex-shrink: 0;
+}
+
+
+
+.man {
+  position: relative;
+  width: 100%;
+  height: auto;
+  display: block;
+  
+}
+
+.right {
+  max-width: 560px;
+}
+
+.line2 {
+  width: 50px;
+  height: 3px;
+  background-color: #FFCA42;
+  display: block;
+  margin-bottom: 30px;
+}
+
+.text2 {
+  color: #969AA0;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+.nums {
+  display: flex;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+.num {
+  padding-right: 35px;
+}
+
+.num.border {
+  border-left: 1px solid #FFCA42;
+  border-right: 1px solid #FFCA42;
+  padding: 0 35px;
+  margin-right: 35px;
+}
+
+.big2 {
+  display: block;
+  font-family: 'Cardo', serif;
+  font-size: 54px;
+  font-weight: 700;
+  color: #1B3764;
+  line-height: 1.1;
+  margin-bottom: 5px;
+}
+
+.sub2 {
+  color: #969AA0;
+  font-size: 16px;
+}
+
+.card2 {
+  background-color: #1B3764;
+  padding: 15px 25px;
+  display: inline-flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.qr {
+  width: 120px;
+  height: 120px;
+  display: block;
+}
+
+.author {
+  display: block;
+  font-family: 'Cardo', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #FFCA42;
+  margin-bottom: 10px;
+}
+
+.mail {
+  color: #B4C7E7;
+  font-size: 16px;
+  line-height: 1.6;
 }
