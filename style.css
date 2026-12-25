@@ -546,3 +546,95 @@ display: block;
   height: auto;
   display: block;
 }
+/* Седьмая секция: Enhance Knowledge & Vision */
+.vision {
+  background-color: #F4F8FF;
+  color: #1B3764;
+  padding: 120px 0;
+}
+
+.grid7 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 65px;
+}
+
+.card7 {
+  background-color: #FFFFFF;
+  width: calc(50% - 15px);
+  padding: 42px 45px;
+}
+
+.card7 .h3 {
+  font-family: 'Cardo', serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1B3764;
+  margin-bottom: 14px;
+}
+
+.p7 {
+  font-family: 'Inter', sans-serif;
+  color: #969AA0;
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 45px;
+}
+
+.part {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 17px;
+}
+
+.part strong {
+  font-family: 'Cardo', serif;
+  font-size: 21px;
+  color: #1B3764;
+}
+
+.part span {
+  color: #969AA0;
+}
+
+.bot7 {
+  text-align: center;
+}
+
+.btn7 {
+  background-color: #FFCA42;
+  color: #1B3764;
+  font-family: 'Cardo', serif;
+  font-weight: 700;
+  font-size: 19px;
+  padding: 22px 85px;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 30px;
+  transition: 0.2s;
+}
+
+.btn7:hover {
+  background-color: #e6b335;
+}
+
+.note {
+  font-family: 'Inter', sans-serif;
+  color: #969AA0;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.ask {
+  color: #1B3764;
+  text-decoration: underline;
+}
