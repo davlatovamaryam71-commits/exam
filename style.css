@@ -638,3 +638,140 @@ display: block;
   color: #1B3764;
   text-decoration: underline;
 }
+/* Восьмая секция: Words From Our Readers */
+.readers {
+  background-color: #FFFFFF;
+  color: #1B3764;
+  padding: 130px 0;
+}
+
+.box8 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+}
+
+.left8 {
+  width: 35%;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.dots {
+  display: flex;
+  gap: 5px;
+}
+
+.dot3 {
+  width: 18px;
+  height: 18px;
+  background-color: #FFCA42;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dot3.half {
+  background: linear-gradient(90deg, #FFCA42 50%, #FFFFFF 50%);
+  border: 1px solid #FFCA42;
+}
+
+.score {
+  font-family: 'Cardo', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #1B3764;
+}
+
+.overall {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  color: #1B3764;
+}
+
+.right8 {
+  width: 65%;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.col8 {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.card8 {
+  background-color: #1B3764;
+  color: #FFFFFF;
+  padding: 35px 35px;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.ava {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.uname {
+  display: block;
+  font-family: 'Cardo', serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 6px;
+}
+
+.stars {
+  display: flex;
+  gap: 4px;
+}
+
+.sdot {
+  width: 13px;
+  height: 13px;
+  background-color: #FFCA42;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.sdot.half {
+  background: linear-gradient(90deg, #FFCA42 50%, transparent 50%);
+  border: 1px solid #FFCA42;
+}
+
+.sdot.empty {
+  background-color: transparent;
+  border: 1px solid #FFCA42;
+}
+
+.quote {
+  font-family: 'Cardo', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 12px;
+}
+
+.qtext {
+  font-family: 'Inter', sans-serif;
+  color: #B4C7E7;
+  font-size: 16px;
+  line-height: 1.7;
+}
